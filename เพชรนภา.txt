@@ -1,0 +1,9 @@
+<html>
+ <head>
+	<title>โรงเรียนพังโคนวิทยาคม</title>
+ </head>
+ <body text="#1a237e"> 
+<body bgcolor="#FFFF66">
+นางสาวเพชรนภา เหลาพรม ชั้นม.5/4 เลขที่ 25
+ </body>
+</html>
